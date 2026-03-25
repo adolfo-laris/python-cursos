@@ -31,12 +31,13 @@ times = (
 "Remo",
 "Cruzeiro"
 )
-#for pos, times in enumerate(times):
-#    print(f'{pos+1}a: {times}')
-
+print('-='*20)
 print(f'A. Os cinco primeiros colocados sao: {times[0:5]}')
-print(f'B. Os quatro ultimos colocados sao: {times[16:]}')
+print('-='*20)
+print(f'B. Os quatro ultimos colocados sao: {times[16:]}') #times[-4:]
+print('-='*20)
 print(f'C. A lista de times em ordem alfabetica e: {sorted(times)}')
+print('-='*20)
 if 'Chapecoense' in times:
     pos = times.index('Chapecoense')
     print(f'A posicao do Chapecoense e: {pos+1}')
