@@ -7,3 +7,38 @@ B. Os ultimos 4 colocados da tabela.
 C. Uma lista com os times em ordem alfabetica.
 D. Em que posicao na tabela esta o time CHapecoense.
 '''
+
+#25/03/2026
+times = (
+"São Paulo",
+"Palmeiras",
+"Flamengo",
+"Fluminense",
+"Bahia",
+"Red Bull Bragantino",
+"Coritiba",
+"Athletico-PR",
+"Grêmio",
+"Corinthians",
+"Vitória",
+"Mirassol",
+"Atlético-MG",
+"Santos",
+"Vasco da Gama",
+"Internacional",
+"Botafogo",
+"Chapecoense",
+"Remo",
+"Cruzeiro"
+)
+#for pos, times in enumerate(times):
+#    print(f'{pos+1}a: {times}')
+
+print(f'A. Os cinco primeiros colocados sao: {times[0:5]}')
+print(f'B. Os quatro ultimos colocados sao: {times[16:]}')
+print(f'C. A lista de times em ordem alfabetica e: {sorted(times)}')
+if 'Chapecoense' in times:
+    pos = times.index('Chapecoense')
+    print(f'A posicao do Chapecoense e: {pos+1}')
+else:
+    print('O chapecoense nao esta entre os 20 primeiros da tabela do brasileirao!')
